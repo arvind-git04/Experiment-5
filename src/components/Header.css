@@ -1,0 +1,9 @@
+.exp-header { background: #0077cc; box-shadow: 0 2px 8px rgba(0,0,0,0.15); position: sticky; top: 0; z-index: 100; }
+.exp-header-inner { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; display: flex; align-items: center; gap: 1.5rem; height: 56px; }
+.home-btn { background: rgba(255,255,255,0.15); border: 1.5px solid rgba(255,255,255,0.4); border-radius: 6px; color: #fff; font-size: 0.82rem; font-weight: 700; padding: 0.35rem 0.85rem; transition: background 0.15s; white-space: nowrap; }
+.home-btn:hover { background: rgba(255,255,255,0.28); }
+.exp-nav { display: flex; gap: 6px; flex-wrap: wrap; }
+.exp-nav-btn { background: transparent; border: 1.5px solid rgba(255,255,255,0.35); border-radius: 6px; color: rgba(255,255,255,0.85); font-size: 0.82rem; font-weight: 700; padding: 0.35rem 1rem; transition: all 0.15s; font-family: Arial, Helvetica, sans-serif; }
+.exp-nav-btn:hover { background: rgba(255,255,255,0.15); color: #fff; }
+.exp-nav-btn.active { background: #fff; color: #0077cc; border-color: #fff; }
+@media (max-width: 600px) { .exp-header-inner { height: auto; padding: 0.75rem 1rem; flex-wrap: wrap; } }
